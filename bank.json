@@ -16,20 +16,20 @@
     "txnDate": "2026-12-04T14:22:18.125Z"
   },
   {
-    "accNumber": "EF4592-92518374",
-    "accName": "Khalid Al Rashdi",
-    "amount": 3200,
-    "txnType": "deposit",
-    "currency": "AED",
-    "txnDate": "2026-12-02T09:15:33.782Z"
-  },
-  {
     "accNumber": "GH6713-61482937",
     "accName": "Aisha Al Maawali",
     "amount": 875.625,
     "txnType": "withdrawal",
     "currency": "SAR",
     "txnDate": "2026-11-29T18:42:51.314Z"
+  },
+  {
+    "accNumber": "EF4592-92518374",
+    "accName": "Khalid Al Rashdi",
+    "amount": 3200,
+    "txnType": "deposit",
+    "currency": "AED",
+    "txnDate": "2026-12-02T09:15:33.782Z"
   },
   {
     "accNumber": "JK8045-29384716",
