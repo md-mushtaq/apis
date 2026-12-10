@@ -32,6 +32,14 @@
     "txnDate": "2026-12-02T09:15:33.782Z"
   },
   {
+    "accNumber": "NP3651-57291836",
+    "accName": "Hamad Al Shukaili",
+    "amount": 980.125,
+    "txnType": "deposit",
+    "currency": "SAR",
+    "txnDate": "2026-11-22T07:19:12.987Z"
+  },
+  {
     "accNumber": "JK8045-29384716",
     "accName": "Salim Al Kindi",
     "amount": 150.5,
@@ -46,14 +54,6 @@
     "txnType": "withdrawal",
     "currency": "OMR",
     "txnDate": "2026-11-25T16:35:49.231Z"
-  },
-  {
-    "accNumber": "NP3651-57291836",
-    "accName": "Hamad Al Shukaili",
-    "amount": 980.125,
-    "txnType": "deposit",
-    "currency": "SAR",
-    "txnDate": "2026-11-22T07:19:12.987Z"
   },
   {
     "accNumber": "QR4726-41928375",
