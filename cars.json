@@ -1,0 +1,74 @@
+[
+    {
+        carVin: "1HGCM82633A004521",
+        brand: "Toyota Camry 2023",
+        importerName: "Ahmed Al Balushi",
+        importDate: "2025-01-15",
+        price: 9500,
+        fuelType: "Petrol",
+        image: "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb"
+    },
+    {
+        carVin: "WBAJA5C55JWA12345",
+        brand: "BMW 520i 2022",
+        importerName: "Mohammed Al Hinai",
+        importDate: "2025-02-20",
+        price: 14500,
+        fuelType: "Petrol",
+        image: "https://images.unsplash.com/photo-1555215695-3004980ad54e"
+    },
+    {
+        carVin: "JTNB11HK5J3006789",
+        brand: "Toyota Corolla 2021",
+        importerName: "Khalid Al Shukaili",
+        importDate: "2025-03-10",
+        price: 7200,
+        fuelType: "Petrol",
+        image: "https://images.unsplash.com/photo-1623869675781-80aa31012a5a"
+    },
+    {
+        carVin: "1C4RJFBG5FC123456",
+        brand: "Jeep Grand Cherokee 2020",
+        importerName: "Salim Al Rashdi",
+        importDate: "2025-04-05",
+        price: 11500,
+        fuelType: "Petrol",
+        image: "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf"
+    },
+    {
+        carVin: "WVWZZZ3CZWE123456",
+        brand: "Volkswagen Passat 2019",
+        importerName: "Hamad Al Maawali",
+        importDate: "2025-05-12",
+        price: 6800,
+        fuelType: "Diesel",
+        image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2"
+    },
+    {
+        carVin: "SALWR2EF8GA123456",
+        brand: "Range Rover Sport 2022",
+        importerName: "Rashid Al Kindi",
+        importDate: "2025-06-18",
+        price: 22000,
+        fuelType: "Diesel",
+        image: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6"
+    },
+    {
+        carVin: "JM3KFBDM5L0123456",
+        brand: "Mazda CX-5 2021",
+        importerName: "Abdullah Al Farsi",
+        importDate: "2025-07-22",
+        price: 8900,
+        fuelType: "Petrol",
+        image: "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b"
+    },
+    {
+        carVin: "WDDZF4KB5KA123456",
+        brand: "Mercedes-Benz E200 2020",
+        importerName: "Yaqoob Al Lawati",
+        importDate: "2025-08-30",
+        price: 16500,
+        fuelType: "Petrol",
+        image: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8"
+    }
+]
