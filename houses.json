@@ -37,7 +37,7 @@
   },
   {
     "houseId": "E5T47Q",
-    "company": "Khimji Ramdas Property",
+    "company": "Al Mouj Properties",
     "renterName": "Salim Al Riyami",
     "rentDate": "2022-06-18",
     "rent": 550,
@@ -50,12 +50,12 @@
     "renterName": "Priya Nair",
     "rentDate": "2025-09-12",
     "rent": 220,
-    "houseType": "Flat",
+    "houseType": "Villa",
     "image": "https://images.unsplash.com/photo-1600607687644-c7171b42498f"
   },
   {
     "houseId": "G3M76A",
-    "company": "Oman Property Finder",
+    "company": "Muscat Hills Properties",
     "renterName": "Mohammed Al Farsi",
     "rentDate": "2021-12-25",
     "rent": 700,
@@ -63,12 +63,30 @@
     "image": "https://images.unsplash.com/photo-1600585154526-990dced4db0d"
   },
   {
+    "houseId": "H6P49Y",
+    "company": "Al Habib Real Estate",
+    "renterName": "Robert Wilson",
+    "rentDate": "2024-02-14",
+    "rent": 300,
+    "houseType": "Flat",
+    "image": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3"
+  },
+  {
+    "houseId": "J1V84K",
+    "company": "Al Zubair Properties",
+    "renterName": "Aisha Al Shukaili",
+    "rentDate": "2023-05-30",
+    "rent": 600,
+    "houseType": "Villa",
+    "image": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde"
+  },
+  {
     "houseId": "K7N52B",
     "company": "Muscat Hills Properties",
     "renterName": "Michael Fernandes",
     "rentDate": "2026-08-01",
     "rent": 250,
-    "houseType": "Flat",
+    "houseType": "Villa",
     "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0"
   }
 ]
