@@ -1,14 +1,5 @@
 [
   {
-    "houseId": "A7K92M",
-    "company": "Aqar Oman",
-    "renterName": "Ahmed Al Balushi",
-    "rentDate": "2025-03-15",
-    "rent": 450,
-    "houseType": "Villa",
-    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9"
-  },
-  {
     "houseId": "B4X81P",
     "company": "Hamptons International Oman",
     "renterName": "John Mathew",
@@ -16,15 +7,6 @@
     "rent": 280,
     "houseType": "Flat",
     "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
-  },
-  {
-    "houseId": "C9R35L",
-    "company": "Savills Oman",
-    "renterName": "Fatma Al Hinai",
-    "rentDate": "2026-01-10",
-    "rent": 650,
-    "houseType": "Villa",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
   },
   {
     "houseId": "D2W68N",
