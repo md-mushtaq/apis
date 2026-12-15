@@ -1,6 +1,6 @@
 [
   {
-    "houseId": "H001",
+    "houseId": "A7K92M",
     "company": "Aqar Oman",
     "renterName": "Ahmed Al Balushi",
     "rentDate": "2025-03-15",
@@ -9,7 +9,7 @@
     "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9"
   },
   {
-    "houseId": "H002",
+    "houseId": "B4X81P",
     "company": "Hamptons International Oman",
     "renterName": "John Mathew",
     "rentDate": "2024-07-20",
@@ -18,7 +18,7 @@
     "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
   },
   {
-    "houseId": "H003",
+    "houseId": "C9R35L",
     "company": "Savills Oman",
     "renterName": "Fatma Al Hinai",
     "rentDate": "2026-01-10",
@@ -27,7 +27,7 @@
     "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
   },
   {
-    "houseId": "H004",
+    "houseId": "D2W68N",
     "company": "Al Mouj Properties",
     "renterName": "David Thomas",
     "rentDate": "2023-11-05",
@@ -36,7 +36,7 @@
     "image": "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d"
   },
   {
-    "houseId": "H005",
+    "houseId": "E5T47Q",
     "company": "Khimji Ramdas Property",
     "renterName": "Salim Al Riyami",
     "rentDate": "2022-06-18",
@@ -45,7 +45,7 @@
     "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea"
   },
   {
-    "houseId": "H006",
+    "houseId": "F8J21Z",
     "company": "Betterhomes Oman",
     "renterName": "Priya Nair",
     "rentDate": "2025-09-12",
@@ -54,7 +54,7 @@
     "image": "https://images.unsplash.com/photo-1600607687644-c7171b42498f"
   },
   {
-    "houseId": "H007",
+    "houseId": "G3M76A",
     "company": "Oman Property Finder",
     "renterName": "Mohammed Al Farsi",
     "rentDate": "2021-12-25",
@@ -63,25 +63,7 @@
     "image": "https://images.unsplash.com/photo-1600585154526-990dced4db0d"
   },
   {
-    "houseId": "H008",
-    "company": "Al Habib Real Estate",
-    "renterName": "Robert Wilson",
-    "rentDate": "2024-02-14",
-    "rent": 300,
-    "houseType": "Flat",
-    "image": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3"
-  },
-  {
-    "houseId": "H009",
-    "company": "Al Zubair Properties",
-    "renterName": "Aisha Al Shukaili",
-    "rentDate": "2023-05-30",
-    "rent": 600,
-    "houseType": "Villa",
-    "image": "https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde"
-  },
-  {
-    "houseId": "H010",
+    "houseId": "K7N52B",
     "company": "Muscat Hills Properties",
     "renterName": "Michael Fernandes",
     "rentDate": "2026-08-01",
